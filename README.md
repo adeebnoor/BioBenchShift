@@ -10,6 +10,10 @@ BioBenchShift is the companion reproducibility repository for a study of how bio
 
 This repository does not establish that these rankings were used to choose actual laboratory experiments, that an algorithm is generally superior, or that later database additions measure unbiased discovery yield.
 
+## Secondary decision-identity audit (H7, added 2 December 2026)
+
+A later, secondary analysis applies the RIDI decision-identity audit ([ridi-audit](https://pypi.org/project/ridi-audit/) 1.1.1) to the BioGRID hypothesis queues under the frozen H5c protocol ([amendment](protocols/H7_RIDI_IDENTITY_AUDIT_20261202.md), [results](results/h7_ridi_identity_audit.md)). Switching from the conventional-selected to the structure-neutralized-selected family changed 99.0% of the top-100 queue, against at most 15.0% between leave-one-initialization-out ensembles of the same family. At K = 100 and 500, 7 and 20 relations first recorded in BioGRID 5.0.261 entered the queue and none left; at K = 1,000 and 5,000, 25 and 82 entered while 3 and 16 left. The RIDI zero-turnover certificate did not hold for either family at any K, so within-family turnover is reported empirically. Later-recorded relations reflect curation, not unbiased truth.
+
 ## Evidence and boundaries
 
 - Endpoint degree alone discriminated observed from randomly sampled unknown pairs across four relation families. Degree matching reduced that signal. In DTI, AUROC remained 0.620 rather than reaching chance; the other three reported matched AUROCs were 0.513, 0.519 and 0.513.

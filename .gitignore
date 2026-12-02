@@ -32,3 +32,6 @@ submission_private/
 
 # Logs
 *.log
+
+# Downloaded external data (hashes recorded in results/*.sha256)
+external_data/
