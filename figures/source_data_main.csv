@@ -1,76 +1,100 @@
 figure,panel,analysis,series,x,value,lower,upper,unit,source_result
-1,a,degree_only_auc,Conventional,DTI,0.983,,,AUROC,results/biosnap_dti_gate1.md
-1,a,degree_only_auc,Neutralized,DTI,0.620,,,AUROC,results/biosnap_dti_gate1.md
-1,a,degree_only_auc,Conventional,HuRI_PPI,0.928,,,AUROC,results/huri_ppi_gate1.md
-1,a,degree_only_auc,Neutralized,HuRI_PPI,0.513,,,AUROC,results/huri_ppi_gate1.md
-1,a,degree_only_auc,Conventional,Compound_Disease,0.871,,,AUROC,results/hetionet_ctd_gate1.md
-1,a,degree_only_auc,Neutralized,Compound_Disease,0.519,,,AUROC,results/hetionet_ctd_gate1.md
-1,a,degree_only_auc,Conventional,Disease_Gene,0.876,,,AUROC,results/hetionet_dag_gate1.md
-1,a,degree_only_auc,Neutralized,Disease_Gene,0.513,,,AUROC,results/hetionet_dag_gate1.md
-1,b,dti_full_panel_auc,Conventional,SVD,0.951,,,AUROC,results/dti_fair_model_selection_panel_5seed.md
-1,b,dti_full_panel_auc,Neutralized,SVD,0.915,,,AUROC,results/dti_fair_model_selection_panel_5seed.md
-1,b,dti_full_panel_auc,Conventional,NeuralMF,0.996,,,AUROC,results/dti_fair_model_selection_panel_5seed.md
-1,b,dti_full_panel_auc,Neutralized,NeuralMF,0.907,,,AUROC,results/dti_fair_model_selection_panel_5seed.md
-1,b,dti_full_panel_auc,Conventional,LightGCN,0.989,,,AUROC,results/dti_fair_model_selection_panel_5seed.md
-1,b,dti_full_panel_auc,Neutralized,LightGCN,0.881,,,AUROC,results/dti_fair_model_selection_panel_5seed.md
-1,b,dti_full_panel_auc,Conventional,GraphBAN,0.997,,,AUROC,results/dti_fair_model_selection_panel_5seed.md
-1,b,dti_full_panel_auc,Neutralized,GraphBAN,0.927,,,AUROC,results/dti_fair_model_selection_panel_5seed.md
-2,a,ppi_model_auc,Conventional,NeuralMF,0.931,,,AUROC,results/h4_biogrid_temporal_model_table.csv
-2,a,ppi_model_auc,Neutralized,NeuralMF,0.552,,,AUROC,results/h4_biogrid_temporal_model_table.csv
-2,a,ppi_model_auc,Conventional,LightGCN,0.908,,,AUROC,results/h4_biogrid_temporal_model_table.csv
-2,a,ppi_model_auc,Neutralized,LightGCN,0.595,,,AUROC,results/h4_biogrid_temporal_model_table.csv
-2,a,ppi_model_auc,Conventional,SVD,0.877,,,AUROC,results/h4_biogrid_temporal_model_table.csv
-2,a,ppi_model_auc,Neutralized,SVD,0.766,,,AUROC,results/h4_biogrid_temporal_model_table.csv
-2,b,ppi_turnover,Cross_selected,100,0.990,,,HT,results/h5c_biogrid_ppi_identity.md
-2,b,ppi_turnover,Within_NeuralMF_LOO,100,0.137,,,HT,results/h5c_biogrid_ppi_identity.md
-2,b,ppi_turnover,Within_SVD_LOO,100,0.050,,,HT,results/h5c_biogrid_ppi_identity.md
-2,b,ppi_turnover,Cross_selected,500,0.986,,,HT,results/h5c_biogrid_ppi_identity.md
-2,b,ppi_turnover,Within_NeuralMF_LOO,500,0.139,,,HT,results/h5c_biogrid_ppi_identity.md
-2,b,ppi_turnover,Within_SVD_LOO,500,0.035,,,HT,results/h5c_biogrid_ppi_identity.md
-2,b,ppi_turnover,Cross_selected,1000,0.976,,,HT,results/h5c_biogrid_ppi_identity.md
-2,b,ppi_turnover,Within_NeuralMF_LOO,1000,0.130,,,HT,results/h5c_biogrid_ppi_identity.md
-2,b,ppi_turnover,Within_SVD_LOO,1000,0.038,,,HT,results/h5c_biogrid_ppi_identity.md
-3,a,biogrid_future_hits,SVD,100,7,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,NeuralMF,100,0,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,LightGCN,100,0,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,SVD,500,18,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,NeuralMF,500,1,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,LightGCN,500,4,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,SVD,1000,26,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,NeuralMF,1000,5,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,LightGCN,1000,5,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,SVD,5000,87,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,NeuralMF,5000,22,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,LightGCN,5000,30,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,SVD,10000,159,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,NeuralMF,10000,42,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,LightGCN,10000,66,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,SVD,50000,522,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,NeuralMF,50000,181,,,count,results/h4b_biogrid_future_yield.md
-3,a,biogrid_future_hits,LightGCN,50000,241,,,count,results/h4b_biogrid_future_yield.md
-3,b,biogrid_recall_delta,SVD_minus_NeuralMF,100,0.0012,0.0004,0.0023,recall_difference,results/h4c_biogrid_future_uncertainty.md
-3,b,biogrid_recall_delta,SVD_minus_NeuralMF,500,0.0030,0.0016,0.0046,recall_difference,results/h4c_biogrid_future_uncertainty.md
-3,b,biogrid_recall_delta,SVD_minus_NeuralMF,1000,0.0037,0.0020,0.0057,recall_difference,results/h4c_biogrid_future_uncertainty.md
-3,b,biogrid_recall_delta,SVD_minus_NeuralMF,5000,0.0115,0.0082,0.0151,recall_difference,results/h4c_biogrid_future_uncertainty.md
-3,b,biogrid_recall_delta,SVD_minus_NeuralMF,10000,0.0208,0.0163,0.0252,recall_difference,results/h4c_biogrid_future_uncertainty.md
-3,b,biogrid_recall_delta,SVD_minus_NeuralMF,50000,0.0605,0.0531,0.0680,recall_difference,results/h4c_biogrid_future_uncertainty.md
-4,a,dti_winner_count,Conventional,GraphBAN,4,,,count,results/dti_fair_model_selection_panel_5seed.md
-4,a,dti_winner_count,Conventional,NeuralMF,1,,,count,results/dti_fair_model_selection_panel_5seed.md
-4,a,dti_winner_count,Conventional,SVD,0,,,count,results/dti_fair_model_selection_panel_5seed.md
-4,a,dti_winner_count,Conventional,LightGCN,0,,,count,results/dti_fair_model_selection_panel_5seed.md
-4,a,dti_winner_count,Neutralized,GraphBAN,4,,,count,results/dti_fair_model_selection_panel_5seed.md
-4,a,dti_winner_count,Neutralized,SVD,1,,,count,results/dti_fair_model_selection_panel_5seed.md
-4,a,dti_winner_count,Neutralized,NeuralMF,0,,,count,results/dti_fair_model_selection_panel_5seed.md
-4,a,dti_winner_count,Neutralized,LightGCN,0,,,count,results/dti_fair_model_selection_panel_5seed.md
-4,b,chembl_primary_hits,SVD,100,3,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,NeuralMF,100,0,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,SVD,500,5,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,NeuralMF,500,0,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,SVD,1000,6,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,NeuralMF,1000,2,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,SVD,5000,13,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,NeuralMF,5000,12,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,SVD,10000,15,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,NeuralMF,10000,19,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,SVD,50000,23,,,count,results/h6_chembl_dti_external.md
-4,b,chembl_primary_hits,NeuralMF,50000,35,,,count,results/h6_chembl_dti_external.md
+1,a,degree_only_auc,Conventional,DTI,0.983328,0.981862,0.984794,"AUROC (mean, SD)",results/biosnap_dti_gate1_summary.json
+1,a,degree_only_auc,Matched,DTI,0.619817,0.608289,0.631346,"AUROC (mean, SD)",results/biosnap_dti_gate1_summary.json
+1,a,degree_only_auc,Conventional,HuRI_PPI,0.92832,0.9264,0.93024,"AUROC (mean, SD)",results/huri_ppi_gate1_summary.json
+1,a,degree_only_auc,Matched,HuRI_PPI,0.513484,0.512716,0.514252,"AUROC (mean, SD)",results/huri_ppi_gate1_summary.json
+1,a,degree_only_auc,Conventional,Compound_Disease,0.871294,0.85209,0.890499,"AUROC (mean, SD)",results/hetionet_ctd_gate1_summary.json
+1,a,degree_only_auc,Matched,Compound_Disease,0.518875,0.509135,0.528616,"AUROC (mean, SD)",results/hetionet_ctd_gate1_summary.json
+1,a,degree_only_auc,Conventional,Disease_Gene,0.876009,0.87039,0.881628,"AUROC (mean, SD)",results/hetionet_dag_gate1_summary.json
+1,a,degree_only_auc,Matched,Disease_Gene,0.513061,0.511449,0.514673,"AUROC (mean, SD)",results/hetionet_dag_gate1_summary.json
+1,b,dti_panel_auc,Conventional,SVD,0.950627,0.945108,0.956145,"AUROC (mean, SD)",results/dti_fair_model_selection_panel_5seed_model_table.csv
+1,b,dti_panel_auc,Matched,SVD,0.915038,0.909006,0.921071,"AUROC (mean, SD)",results/dti_fair_model_selection_panel_5seed_model_table.csv
+1,b,dti_panel_auc,Conventional,NeuralMF,0.996493,0.99554,0.997447,"AUROC (mean, SD)",results/dti_fair_model_selection_panel_5seed_model_table.csv
+1,b,dti_panel_auc,Matched,NeuralMF,0.907217,0.902618,0.911815,"AUROC (mean, SD)",results/dti_fair_model_selection_panel_5seed_model_table.csv
+1,b,dti_panel_auc,Conventional,LightGCN,0.98869,0.987618,0.989763,"AUROC (mean, SD)",results/dti_fair_model_selection_panel_5seed_model_table.csv
+1,b,dti_panel_auc,Matched,LightGCN,0.881103,0.875535,0.88667,"AUROC (mean, SD)",results/dti_fair_model_selection_panel_5seed_model_table.csv
+1,b,dti_panel_auc,Conventional,GraphBAN,0.997122,0.996828,0.997416,"AUROC (mean, SD)",results/dti_fair_model_selection_panel_5seed_model_table.csv
+1,b,dti_panel_auc,Matched,GraphBAN,0.927247,0.914989,0.939504,"AUROC (mean, SD)",results/dti_fair_model_selection_panel_5seed_model_table.csv
+1,c,ppi_model_auc,Conventional,SVD,0.877334,,,AUROC,results/h4_biogrid_temporal_model_table.csv
+1,c,ppi_model_auc,Matched,SVD,0.765791,,,AUROC,results/h4_biogrid_temporal_model_table.csv
+1,c,ppi_model_auc,Conventional,NeuralMF,0.931435,,,AUROC,results/h4_biogrid_temporal_model_table.csv
+1,c,ppi_model_auc,Matched,NeuralMF,0.551732,,,AUROC,results/h4_biogrid_temporal_model_table.csv
+1,c,ppi_model_auc,Conventional,LightGCN,0.908458,,,AUROC,results/h4_biogrid_temporal_model_table.csv
+1,c,ppi_model_auc,Matched,LightGCN,0.595307,,,AUROC,results/h4_biogrid_temporal_model_table.csv
+2,a,dti_turnover,Cross_selected,100,1,,,HT,results/h5b_ensemble_confirmatory_table.csv
+2,a,dti_turnover,Within_NeuralMF,100,0.085,,,HT (LOO mean),results/h5b_ensemble_confirmatory_table.csv
+2,a,dti_turnover,Within_SVD,100,0.042,,,HT (LOO mean),results/h5b_ensemble_confirmatory_table.csv
+2,a,dti_turnover,Cross_selected,500,1,,,HT,results/h5b_ensemble_confirmatory_table.csv
+2,a,dti_turnover,Within_NeuralMF,500,0.0048,,,HT (LOO mean),results/h5b_ensemble_confirmatory_table.csv
+2,a,dti_turnover,Within_SVD,500,0.0332,,,HT (LOO mean),results/h5b_ensemble_confirmatory_table.csv
+2,a,dti_turnover,Cross_selected,1000,0.939,,,HT,results/h5b_ensemble_confirmatory_table.csv
+2,a,dti_turnover,Within_NeuralMF,1000,0.066,,,HT (LOO mean),results/h5b_ensemble_confirmatory_table.csv
+2,a,dti_turnover,Within_SVD,1000,0.0382,,,HT (LOO mean),results/h5b_ensemble_confirmatory_table.csv
+2,b,ppi_turnover,Cross_selected,100,0.99,,,HT,results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Within_NeuralMF,100,0.136667,,,HT (LOO mean),results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Within_SVD,100,0.05,,,HT (LOO mean),results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Cross_selected,500,0.986,,,HT,results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Within_NeuralMF,500,0.138667,,,HT (LOO mean),results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Within_SVD,500,0.0346667,,,HT (LOO mean),results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Cross_selected,1000,0.976,,,HT,results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Within_NeuralMF,1000,0.129667,,,HT (LOO mean),results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Within_SVD,1000,0.038,,,HT (LOO mean),results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Cross_selected,5000,0.9324,,,HT,results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Within_NeuralMF,5000,0.118533,,,HT (LOO mean),results/h7_ridi_identity_audit_summary.json
+2,b,ppi_turnover,Within_SVD,5000,0.0342667,,,HT (LOO mean),results/h7_ridi_identity_audit_summary.json
+3,a,biogrid_future_hits,SVD,100,7,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,SVD,500,18,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,SVD,1000,26,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,SVD,5000,87,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,SVD,10000,159,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,SVD,50000,522,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,NeuralMF,100,0,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,NeuralMF,500,1,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,NeuralMF,1000,5,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,NeuralMF,5000,22,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,NeuralMF,10000,42,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,NeuralMF,50000,181,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,LightGCN,100,0,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,LightGCN,500,4,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,LightGCN,1000,5,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,LightGCN,5000,30,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,LightGCN,10000,66,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,LightGCN,50000,241,,,count,results/h4b_biogrid_future_yield_table.csv
+3,b,biogrid_recall_delta,SVD_minus_NeuralMF,100,0.00124224,0.000354925,0.00230701,recall difference (95% CI),results/h4c_biogrid_future_uncertainty_paired.csv
+3,b,biogrid_recall_delta,SVD_minus_NeuralMF,500,0.00301686,0.00159716,0.00461402,recall difference (95% CI),results/h4c_biogrid_future_uncertainty_paired.csv
+3,b,biogrid_recall_delta,SVD_minus_NeuralMF,1000,0.00372671,0.00195209,0.00567879,recall difference (95% CI),results/h4c_biogrid_future_uncertainty_paired.csv
+3,b,biogrid_recall_delta,SVD_minus_NeuralMF,5000,0.011535,0.00816327,0.0150843,recall difference (95% CI),results/h4c_biogrid_future_uncertainty_paired.csv
+3,b,biogrid_recall_delta,SVD_minus_NeuralMF,10000,0.0207631,0.0163265,0.0251996,recall difference (95% CI),results/h4c_biogrid_future_uncertainty_paired.csv
+3,b,biogrid_recall_delta,SVD_minus_NeuralMF,50000,0.0605146,0.0530612,0.0679681,recall difference (95% CI),results/h4c_biogrid_future_uncertainty_paired.csv
+3,c,biogrid_ledger,Entering,100,7,,,count,results/h7_ridi_identity_audit_summary.json
+3,c,biogrid_ledger,Leaving,100,0,,,count,results/h7_ridi_identity_audit_summary.json
+3,c,biogrid_ledger,Entering,500,20,,,count,results/h7_ridi_identity_audit_summary.json
+3,c,biogrid_ledger,Leaving,500,0,,,count,results/h7_ridi_identity_audit_summary.json
+3,c,biogrid_ledger,Entering,1000,25,,,count,results/h7_ridi_identity_audit_summary.json
+3,c,biogrid_ledger,Leaving,1000,3,,,count,results/h7_ridi_identity_audit_summary.json
+3,c,biogrid_ledger,Entering,5000,82,,,count,results/h7_ridi_identity_audit_summary.json
+3,c,biogrid_ledger,Leaving,5000,16,,,count,results/h7_ridi_identity_audit_summary.json
+4,a,chembl_hits,NeuralMF,100,0,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,NeuralMF,500,0,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,NeuralMF,1000,2,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,NeuralMF,5000,12,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,NeuralMF,10000,19,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,NeuralMF,50000,35,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,SVD,100,3,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,SVD,500,5,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,SVD,1000,6,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,SVD,5000,13,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,SVD,10000,15,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,SVD,50000,23,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,LightGCN,100,0,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,LightGCN,500,2,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,LightGCN,1000,5,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,LightGCN,5000,11,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,LightGCN,10000,15,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,a,chembl_hits,LightGCN,50000,33,,,count,results/h6_chembl_dti_external_primary_table.csv
+4,b,chembl_hit_delta,SVD_minus_NeuralMF,100,3,0,7,hit difference (95% CI),results/h6b_chembl_dti_uncertainty_table.csv
+4,b,chembl_hit_delta,SVD_minus_NeuralMF,500,5,1,10,hit difference (95% CI),results/h6b_chembl_dti_uncertainty_table.csv
+4,b,chembl_hit_delta,SVD_minus_NeuralMF,1000,4,0,9,hit difference (95% CI),results/h6b_chembl_dti_uncertainty_table.csv
+4,b,chembl_hit_delta,SVD_minus_NeuralMF,5000,1,-6,7,hit difference (95% CI),results/h6b_chembl_dti_uncertainty_table.csv
+4,b,chembl_hit_delta,SVD_minus_NeuralMF,10000,-4,-11,3,hit difference (95% CI),results/h6b_chembl_dti_uncertainty_table.csv
+4,b,chembl_hit_delta,SVD_minus_NeuralMF,50000,-12,-22,-2,hit difference (95% CI),results/h6b_chembl_dti_uncertainty_table.csv

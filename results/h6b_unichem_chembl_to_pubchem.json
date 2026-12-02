@@ -1,0 +1,1323 @@
+{
+"CHEMBL1000": [
+{
+"key": "ZKLPARSLTMPFCP-UHFFFAOYSA-N",
+"pubchem": [
+"2678"
+]
+}
+],
+"CHEMBL100116": [
+{
+"key": "VOKSWYLNZZRQPF-UHFFFAOYSA-N",
+"pubchem": [
+"4736"
+]
+}
+],
+"CHEMBL1016": [
+{
+"key": "HTQMVQVXFRQIKW-UHFFFAOYSA-N",
+"pubchem": [
+"2541"
+]
+}
+],
+"CHEMBL1017": [
+{
+"key": "RMMXLENWKUUMAY-UHFFFAOYSA-N",
+"pubchem": [
+"65999"
+]
+}
+],
+"CHEMBL1023": [
+{
+"key": "NAVMQTYZDKMPEU-UHFFFAOYSA-N",
+"pubchem": [
+"82146"
+]
+}
+],
+"CHEMBL1029": [
+{
+"key": "UQRORFVVSGFNRO-UTINFBMNSA-N",
+"pubchem": [
+"51634"
+]
+}
+],
+"CHEMBL104": [
+{
+"key": "VNFPBHJOKIVQEB-UHFFFAOYSA-N",
+"pubchem": [
+"2812"
+]
+}
+],
+"CHEMBL1043": [
+{
+"key": "MQJKPEGWNLWLTK-UHFFFAOYSA-N",
+"pubchem": [
+"2955"
+]
+}
+],
+"CHEMBL1055": [
+{
+"key": "JIVPVXMEBJLZRO-UHFFFAOYSA-N",
+"pubchem": [
+"2732"
+]
+}
+],
+"CHEMBL1064": [
+{
+"key": "RYMZZMVNJRMUDD-HGQWONQESA-N",
+"pubchem": [
+"54454"
+]
+}
+],
+"CHEMBL1071": [
+{
+"key": "OFPXSFXSNFPTHF-UHFFFAOYSA-N",
+"pubchem": [
+"4614"
+]
+}
+],
+"CHEMBL1089": [
+{
+"key": "RMUCZJUITONUFY-UHFFFAOYSA-N",
+"pubchem": [
+"3675"
+]
+}
+],
+"CHEMBL11": [
+{
+"key": "BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+"pubchem": [
+"3696"
+]
+}
+],
+"CHEMBL1108": [
+{
+"key": "RMEDXOLNCUSCGS-UHFFFAOYSA-N",
+"pubchem": [
+"3168"
+]
+}
+],
+"CHEMBL1110": [
+{
+"key": "JSWZEAMFRNKZNL-UHFFFAOYSA-N",
+"pubchem": [
+"2099"
+]
+}
+],
+"CHEMBL1112": [
+{
+"key": "CEUORZQYGODEFX-UHFFFAOYSA-N",
+"pubchem": [
+"60795"
+]
+}
+],
+"CHEMBL1113": [
+{
+"key": "QWGDMFLQWFTERH-UHFFFAOYSA-N",
+"pubchem": [
+"2170"
+]
+}
+],
+"CHEMBL1118": [
+{
+"key": "KYYIDSXMWOZKMP-UHFFFAOYSA-N",
+"pubchem": [
+"125017"
+]
+}
+],
+"CHEMBL1138": [
+{
+"key": "OLNTVTPDXPETLC-XPWALMASSA-N",
+"pubchem": [
+"150311"
+]
+}
+],
+"CHEMBL1163": [
+{
+"key": "AXRYRYVKAWYZBR-GASGPIRDSA-N",
+"pubchem": [
+"148192"
+]
+}
+],
+"CHEMBL1172": [
+{
+"key": "JAUOIFJMECXRGI-UHFFFAOYSA-N",
+"pubchem": [
+"124087"
+]
+}
+],
+"CHEMBL118": [
+{
+"key": "RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+"pubchem": [
+"2662"
+]
+}
+],
+"CHEMBL12": [
+{
+"key": "AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+"pubchem": [
+"3016"
+]
+}
+],
+"CHEMBL1200374": [
+{
+"key": "BFYIZQONLCFLEV-DAELLWKTSA-N",
+"pubchem": [
+"60198"
+]
+}
+],
+"CHEMBL1200438": [
+{
+"key": "QXHHHPZILQDDPS-UHFFFAOYSA-N",
+"pubchem": [
+"5482"
+]
+}
+],
+"CHEMBL1201335": [
+{
+"key": "ANGKOCUUWGHLCE-UHFFFAOYSA-N",
+"pubchem": [
+"3494"
+]
+}
+],
+"CHEMBL122": [
+{
+"key": "RZJQGNCSTQAWON-UHFFFAOYSA-N",
+"pubchem": [
+"5090"
+]
+}
+],
+"CHEMBL1231": [
+{
+"key": "XIQVNETUBQGFHX-UHFFFAOYSA-N",
+"pubchem": [
+"4634"
+]
+}
+],
+"CHEMBL1237044": [
+{
+"key": "TVYLLZQTGLZFBW-UHFFFAOYSA-N",
+"pubchem": [
+"5523"
+]
+}
+],
+"CHEMBL1256786": [
+{
+"key": "BPZSYCZIITTYBL-UHFFFAOYSA-N",
+"pubchem": [
+"3410"
+]
+}
+],
+"CHEMBL1263": [
+{
+"key": "GIIZNNXWQWCKIB-UHFFFAOYSA-N",
+"pubchem": [
+"5152"
+]
+}
+],
+"CHEMBL1265": [
+{
+"key": "LZCDAPDGXCYOEH-UHFFFAOYSA-N",
+"pubchem": [
+"60164"
+]
+}
+],
+"CHEMBL1278": [
+{
+"key": "AMKVXSZCKVJAGH-UHFFFAOYSA-N",
+"pubchem": [
+"4440"
+]
+}
+],
+"CHEMBL1279": [
+{
+"key": "XPSQPHWEGNHMSK-SECBINFHSA-N",
+"pubchem": [
+"77992"
+]
+}
+],
+"CHEMBL128": [
+{
+"key": "KQKPFRSPSRPDEB-UHFFFAOYSA-N",
+"pubchem": [
+"5358"
+]
+}
+],
+"CHEMBL1282": [
+{
+"key": "DOUYETYNHWVLEO-UHFFFAOYSA-N",
+"pubchem": [
+"57469"
+]
+}
+],
+"CHEMBL13": [
+{
+"key": "IUBSYMUCCVWXPE-UHFFFAOYSA-N",
+"pubchem": [
+"4171"
+]
+}
+],
+"CHEMBL1324": [
+{
+"key": "MIQPIUSUKVNLNT-UHFFFAOYSA-N",
+"pubchem": [
+"4659569"
+]
+}
+],
+"CHEMBL1336": [
+{
+"key": "MLDQJTXFUGDVEO-UHFFFAOYSA-N",
+"pubchem": [
+"216239"
+]
+}
+],
+"CHEMBL134": [
+{
+"key": "GJSURZIOUXUGAL-UHFFFAOYSA-N",
+"pubchem": [
+"2803"
+]
+}
+],
+"CHEMBL1358": [
+{
+"key": "VWUXBMIQPBEWFH-WCCTWKNTSA-N",
+"pubchem": [
+"104741"
+]
+}
+],
+"CHEMBL1373": [
+{
+"key": "YFGHCGITMMYXAQ-UHFFFAOYSA-N",
+"pubchem": [
+"4236"
+]
+}
+],
+"CHEMBL1399": [
+{
+"key": "YBBLVLTVTVSKRW-UHFFFAOYSA-N",
+"pubchem": [
+"2187"
+]
+}
+],
+"CHEMBL1421": [
+{
+"key": "ZBNZXTGUTAYRHI-UHFFFAOYSA-N",
+"pubchem": [
+"3062316"
+]
+}
+],
+"CHEMBL1428": [
+{
+"key": "UIAGMCDKSXEBJQ-UHFFFAOYSA-N",
+"pubchem": [
+"4497"
+]
+}
+],
+"CHEMBL1444": [
+{
+"key": "HPJKCIUCZWXJDR-UHFFFAOYSA-N",
+"pubchem": [
+"3902"
+]
+}
+],
+"CHEMBL1513": [
+{
+"key": "YOSHYTLCDANDAN-UHFFFAOYSA-N",
+"pubchem": [
+"3749"
+]
+}
+],
+"CHEMBL1515": [
+{
+"key": "PMRYVIKBURPHAH-UHFFFAOYSA-N",
+"pubchem": [
+"1349907"
+]
+}
+],
+"CHEMBL1520": [
+{
+"key": "SECKRCOLJRRGGV-UHFFFAOYSA-N",
+"pubchem": [
+"135400189"
+]
+}
+],
+"CHEMBL1621": [
+{
+"key": "PMXMIIMHBWHSKN-UHFFFAOYSA-N",
+"pubchem": [
+"115237"
+]
+}
+],
+"CHEMBL1628227": [
+{
+"key": "ODQWQRRAPPTVAG-UHFFFAOYSA-N",
+"pubchem": [
+"3158"
+]
+}
+],
+"CHEMBL1639": [
+{
+"key": "UXOWGYHJODZGMF-QORCZRPOSA-N",
+"pubchem": [
+"5493444"
+]
+}
+],
+"CHEMBL1657": [
+{
+"key": "OGQICQVSFDPSEI-UHFFFAOYSA-N",
+"pubchem": [
+"5381"
+]
+}
+],
+"CHEMBL1790041": [
+{
+"key": "VMXUWOKSQNHOCA-UHFFFAOYSA-N",
+"pubchem": [
+"5039"
+]
+}
+],
+"CHEMBL185": [
+{
+"key": "GHASVSINZRGABV-UHFFFAOYSA-N",
+"pubchem": [
+"3385"
+]
+}
+],
+"CHEMBL191": [
+{
+"key": "PSIFNNKUMBGKDQ-UHFFFAOYSA-N",
+"pubchem": [
+"3961"
+]
+}
+],
+"CHEMBL192": [
+{
+"key": "BNRNXUUZRGQAQC-UHFFFAOYSA-N",
+"pubchem": [
+"135398744"
+]
+}
+],
+"CHEMBL193": [
+{
+"key": "HYIMSNHJOBLJNT-UHFFFAOYSA-N",
+"pubchem": [
+"4485"
+]
+}
+],
+"CHEMBL2": [
+{
+"key": "IENZQIKPVFGBNW-UHFFFAOYSA-N",
+"pubchem": [
+"4893"
+]
+}
+],
+"CHEMBL20": [
+{
+"key": "BZKPWHYZMXOIDC-UHFFFAOYSA-N",
+"pubchem": [
+"1986"
+]
+}
+],
+"CHEMBL21731": [
+{
+"key": "QSLMDECMDJKHMQ-UHFFFAOYSA-N",
+"pubchem": [
+"4011"
+]
+}
+],
+"CHEMBL220491": [
+{
+"key": "HCRKCZRJWPKOAR-JTQLQIEISA-N",
+"pubchem": [
+"68844"
+]
+}
+],
+"CHEMBL2218896": [
+{
+"key": "GECBBEABIDMGGL-UHFFFAOYSA-N",
+"pubchem": [
+"39860"
+]
+}
+],
+"CHEMBL24": [
+{
+"key": "METKIMKYRPQLGS-UHFFFAOYSA-N",
+"pubchem": [
+"2249"
+]
+}
+],
+"CHEMBL25": [
+{
+"key": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+"pubchem": [
+"2244"
+]
+}
+],
+"CHEMBL27": [
+{
+"key": "AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+"pubchem": [
+"4946"
+]
+}
+],
+"CHEMBL276832": [
+{
+"key": "RPTUSVTUFVMDQK-UHFFFAOYSA-N",
+"pubchem": [
+"3637"
+]
+}
+],
+"CHEMBL289469": [
+{
+"key": "MFWNKCLOYSRHCJ-UHFFFAOYSA-N",
+"pubchem": [
+"3510"
+]
+}
+],
+"CHEMBL30": [
+{
+"key": "AQIXAKUUQRKLND-UHFFFAOYSA-N",
+"pubchem": [
+"2756"
+]
+}
+],
+"CHEMBL313833": [
+{
+"key": "AELCINSCMGFISI-UHFFFAOYSA-N",
+"pubchem": [
+"5530"
+]
+}
+],
+"CHEMBL35": [
+{
+"key": "ZZUFCTLCJUWOSV-UHFFFAOYSA-N",
+"pubchem": [
+"118985385",
+"3440"
+]
+}
+],
+"CHEMBL36": [
+{
+"key": "WKSAUQYGYAYLPV-UHFFFAOYSA-N",
+"pubchem": [
+"4993"
+]
+}
+],
+"CHEMBL406": [
+{
+"key": "NDDAHWYSQHTHNT-UHFFFAOYSA-N",
+"pubchem": [
+"3702"
+]
+}
+],
+"CHEMBL407": [
+{
+"key": "OFBIFZUFASYYRE-UHFFFAOYSA-N",
+"pubchem": [
+"3373"
+]
+}
+],
+"CHEMBL409": [
+{
+"key": "LKJPYSCBVHEWIU-UHFFFAOYSA-N",
+"pubchem": [
+"2375"
+]
+}
+],
+"CHEMBL41": [
+{
+"key": "RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+"pubchem": [
+"3386"
+]
+}
+],
+"CHEMBL415": [
+{
+"key": "GDLIGKIOYRNHDA-UHFFFAOYSA-N",
+"pubchem": [
+"2801"
+]
+}
+],
+"CHEMBL423": [
+{
+"key": "NWIUTZDMDHAVTP-UHFFFAOYSA-N",
+"pubchem": [
+"2369"
+]
+}
+],
+"CHEMBL435": [
+{
+"key": "JZUFKLXOESDKRF-UHFFFAOYSA-N",
+"pubchem": [
+"3639"
+]
+}
+],
+"CHEMBL445": [
+{
+"key": "PHVGLTMQBUFIQQ-UHFFFAOYSA-N",
+"pubchem": [
+"4543"
+]
+}
+],
+"CHEMBL457": [
+{
+"key": "HEMJJKBWTPKOJG-UHFFFAOYSA-N",
+"pubchem": [
+"3463"
+]
+}
+],
+"CHEMBL46": [
+{
+"key": "FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+"pubchem": [
+"4595"
+]
+}
+],
+"CHEMBL469": [
+{
+"key": "OZWKMVRBQXNZKK-UHFFFAOYSA-N",
+"pubchem": [
+"3826"
+]
+}
+],
+"CHEMBL472": [
+{
+"key": "ZNNLBTZKUZBEKO-UHFFFAOYSA-N",
+"pubchem": [
+"3488"
+]
+}
+],
+"CHEMBL473": [
+{
+"key": "IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+"pubchem": [
+"71329"
+]
+}
+],
+"CHEMBL480": [
+{
+"key": "MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+"pubchem": [
+"3883"
+]
+}
+],
+"CHEMBL49": [
+{
+"key": "QWCRAEMEVRGPNT-UHFFFAOYSA-N",
+"pubchem": [
+"2477"
+]
+}
+],
+"CHEMBL494": [
+{
+"key": "HIFJCPQKFCZDDL-ACWOEMLNSA-N",
+"pubchem": [
+"5311181"
+]
+}
+],
+"CHEMBL500": [
+{
+"key": "JZQKKSLKJUAGIC-UHFFFAOYSA-N",
+"pubchem": [
+"4828"
+]
+}
+],
+"CHEMBL502": [
+{
+"key": "ADEBPBSSDYVVLD-UHFFFAOYSA-N",
+"pubchem": [
+"3152"
+]
+}
+],
+"CHEMBL505": [
+{
+"key": "SOYKEARSMXGVTM-UHFFFAOYSA-N",
+"pubchem": [
+"2725"
+]
+}
+],
+"CHEMBL521": [
+{
+"key": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+"pubchem": [
+"3672"
+]
+}
+],
+"CHEMBL526": [
+{
+"key": "OLBCVFGFOZPWHH-UHFFFAOYSA-N",
+"pubchem": [
+"4943"
+]
+}
+],
+"CHEMBL534": [
+{
+"key": "ZCVMWBYGMWKGHF-UHFFFAOYSA-N",
+"pubchem": [
+"3827"
+]
+}
+],
+"CHEMBL535": [
+{
+"key": "WINHZLLDWRZWRT-ATVHPVEESA-N",
+"pubchem": [
+"5329102"
+]
+}
+],
+"CHEMBL54": [
+{
+"key": "LNEPOXFFQSENCJ-UHFFFAOYSA-N",
+"pubchem": [
+"3559"
+]
+}
+],
+"CHEMBL549": [
+{
+"key": "WSEQXVZVJXJVFP-UHFFFAOYSA-N",
+"pubchem": [
+"2771"
+]
+}
+],
+"CHEMBL553": [
+{
+"key": "AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+"pubchem": [
+"176870"
+]
+}
+],
+"CHEMBL563": [
+{
+"key": "SYTBZMRGLBWNTM-UHFFFAOYSA-N",
+"pubchem": [
+"3394"
+]
+}
+],
+"CHEMBL567": [
+{
+"key": "RGCVKNLCSQQDEP-UHFFFAOYSA-N",
+"pubchem": [
+"4748"
+]
+}
+],
+"CHEMBL571": [
+{
+"key": "DKYWVDODHFEZIM-UHFFFAOYSA-N",
+"pubchem": [
+"3825"
+]
+}
+],
+"CHEMBL58": [
+{
+"key": "KKZJGLLVHKMTCM-UHFFFAOYSA-N",
+"pubchem": [
+"4212"
+]
+}
+],
+"CHEMBL589": [
+{
+"key": "UHSKFQJFRQCDBE-UHFFFAOYSA-N",
+"pubchem": [
+"5095"
+]
+}
+],
+"CHEMBL595": [
+{
+"key": "HYAFETHFCAUJAY-UHFFFAOYSA-N",
+"pubchem": [
+"4829"
+]
+}
+],
+"CHEMBL596": [
+{
+"key": "PJMPHNIQZUBGLI-UHFFFAOYSA-N",
+"pubchem": [
+"3345"
+]
+}
+],
+"CHEMBL6": [
+{
+"key": "CGIGDMFJXJATDK-UHFFFAOYSA-N",
+"pubchem": [
+"3715"
+]
+}
+],
+"CHEMBL603": [
+{
+"key": "YEEZWCHGZNKEEK-UHFFFAOYSA-N",
+"pubchem": [
+"5717"
+]
+}
+],
+"CHEMBL611": [
+{
+"key": "VCKUSRYTPJJLNI-UHFFFAOYSA-N",
+"pubchem": [
+"5401"
+]
+}
+],
+"CHEMBL621": [
+{
+"key": "PHLBKPHSAVXXEF-UHFFFAOYSA-N",
+"pubchem": [
+"5533"
+]
+}
+],
+"CHEMBL622": [
+{
+"key": "NNYBQONXHNTVIJ-UHFFFAOYSA-N",
+"pubchem": [
+"3308"
+]
+}
+],
+"CHEMBL629": [
+{
+"key": "KRMDCWKBEZIMAB-UHFFFAOYSA-N",
+"pubchem": [
+"2160"
+]
+}
+],
+"CHEMBL631": [
+{
+"key": "JWHAUXFOSRPERK-UHFFFAOYSA-N",
+"pubchem": [
+"4932"
+]
+}
+],
+"CHEMBL637": [
+{
+"key": "PNVNVHUZROJLTJ-UHFFFAOYSA-N",
+"pubchem": [
+"5656"
+]
+}
+],
+"CHEMBL638": [
+{
+"key": "BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+"pubchem": [
+"71616"
+]
+}
+],
+"CHEMBL639": [
+{
+"key": "MBUVEWMHONZEQD-UHFFFAOYSA-N",
+"pubchem": [
+"2267"
+]
+}
+],
+"CHEMBL643": [
+{
+"key": "PWWVAXIEGOYWEE-UHFFFAOYSA-N",
+"pubchem": [
+"4927"
+]
+}
+],
+"CHEMBL651": [
+{
+"key": "USSIQXCVUWKGNF-UHFFFAOYSA-N",
+"pubchem": [
+"4095"
+]
+}
+],
+"CHEMBL654": [
+{
+"key": "RONZAEMNMFQXRA-UHFFFAOYSA-N",
+"pubchem": [
+"4205"
+]
+}
+],
+"CHEMBL658": [
+{
+"key": "GGCSSNBKKAUURC-UHFFFAOYSA-N",
+"pubchem": [
+"41693"
+]
+}
+],
+"CHEMBL672": [
+{
+"key": "YMTINGFKWWXKFG-UHFFFAOYSA-N",
+"pubchem": [
+"3339"
+]
+}
+],
+"CHEMBL686": [
+{
+"key": "HYYBABOKPJLUIN-UHFFFAOYSA-N",
+"pubchem": [
+"4044"
+]
+}
+],
+"CHEMBL6966": [
+{
+"key": "SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+"pubchem": [
+"2520"
+]
+}
+],
+"CHEMBL707": [
+{
+"key": "RUZYUOTYCVRMRZ-UHFFFAOYSA-N",
+"pubchem": [
+"3157"
+]
+}
+],
+"CHEMBL709": [
+{
+"key": "WNMJYKCGWZFFKR-UHFFFAOYSA-N",
+"pubchem": [
+"2092"
+]
+}
+],
+"CHEMBL71": [
+{
+"key": "ZPEIMTDSQAKGNT-UHFFFAOYSA-N",
+"pubchem": [
+"2726"
+]
+}
+],
+"CHEMBL716": [
+{
+"key": "URKOMYMAXPYINW-UHFFFAOYSA-N",
+"pubchem": [
+"5002"
+]
+}
+],
+"CHEMBL72": [
+{
+"key": "HCYAFALTSJYZDH-UHFFFAOYSA-N",
+"pubchem": [
+"2995"
+]
+}
+],
+"CHEMBL726": [
+{
+"key": "PLDUPXSUYLZYBN-UHFFFAOYSA-N",
+"pubchem": [
+"3372"
+]
+}
+],
+"CHEMBL750": [
+{
+"key": "UBQNRHZMVUUOMG-UHFFFAOYSA-N",
+"pubchem": [
+"11967800",
+"5734"
+]
+}
+],
+"CHEMBL779": [
+{
+"key": "WOXKDUGGOYFFRN-IIBYNOLFSA-N",
+"pubchem": [
+"110635"
+]
+}
+],
+"CHEMBL796": [
+{
+"key": "DUGOZIWVEXMGBE-UHFFFAOYSA-N",
+"pubchem": [
+"4158"
+]
+}
+],
+"CHEMBL806": [
+{
+"key": "MKXKFYHWDHIYRV-UHFFFAOYSA-N",
+"pubchem": [
+"3397"
+]
+}
+],
+"CHEMBL808": [
+{
+"key": "LEZWWPYKPKIXLL-UHFFFAOYSA-N",
+"pubchem": [
+"3198"
+]
+}
+],
+"CHEMBL81": [
+{
+"key": "GZUITABIAKMVPG-UHFFFAOYSA-N",
+"pubchem": [
+"5035"
+]
+}
+],
+"CHEMBL831": [
+{
+"key": "XJGVXQDUIWGIRW-UHFFFAOYSA-N",
+"pubchem": [
+"3964"
+]
+}
+],
+"CHEMBL844": [
+{
+"key": "XYLJNLCSTIOKRM-UHFFFAOYSA-N",
+"pubchem": [
+"2435"
+]
+}
+],
+"CHEMBL85": [
+{
+"key": "RAPZEAPATHNIPO-UHFFFAOYSA-N",
+"pubchem": [
+"5073"
+]
+}
+],
+"CHEMBL86": [
+{
+"key": "TTWJBBZEZQICBI-UHFFFAOYSA-N",
+"pubchem": [
+"4168"
+]
+}
+],
+"CHEMBL865": [
+{
+"key": "LNPDTQAFDNKSHK-UHFFFAOYSA-N",
+"pubchem": [
+"119607"
+]
+}
+],
+"CHEMBL870": [
+{
+"key": "OGSPWJRAVKPPFI-UHFFFAOYSA-N",
+"pubchem": [
+"2088",
+"44400013"
+]
+}
+],
+"CHEMBL878": [
+{
+"key": "AQCHWTWZEMGIFD-UHFFFAOYSA-N",
+"pubchem": [
+"4170"
+]
+}
+],
+"CHEMBL894": [
+{
+"key": "SNPPWIUOZRMYNY-UHFFFAOYSA-N",
+"pubchem": [
+"444"
+]
+}
+],
+"CHEMBL896": [
+{
+"key": "ZQDWXGKKHFNSQK-UHFFFAOYSA-N",
+"pubchem": [
+"3658"
+]
+}
+],
+"CHEMBL897": [
+{
+"key": "DBABZHXKTCFAPX-UHFFFAOYSA-N",
+"pubchem": [
+"4911"
+]
+}
+],
+"CHEMBL898": [
+{
+"key": "HUPFGZXOMWLGNK-UHFFFAOYSA-N",
+"pubchem": [
+"3059"
+]
+}
+],
+"CHEMBL900": [
+{
+"key": "QVYRGXJJSLMXQH-UHFFFAOYSA-N",
+"pubchem": [
+"4601"
+]
+}
+],
+"CHEMBL902": [
+{
+"key": "XUFQPHANEAPEMJ-UHFFFAOYSA-N",
+"pubchem": [
+"3325",
+"5353622",
+"5702160"
+]
+}
+],
+"CHEMBL905": [
+{
+"key": "ULFRLSNUDGIQQP-UHFFFAOYSA-N",
+"pubchem": [
+"5078"
+]
+}
+],
+"CHEMBL91": [
+{
+"key": "BYBLEWFAAKGYCD-UHFFFAOYSA-N",
+"pubchem": [
+"4189"
+]
+}
+],
+"CHEMBL911": [
+{
+"key": "ZAFYATHCZYHLPB-UHFFFAOYSA-N",
+"pubchem": [
+"5732"
+]
+}
+],
+"CHEMBL914": [
+{
+"key": "RWTNPBWLLIMQHL-UHFFFAOYSA-N",
+"pubchem": [
+"3348"
+]
+}
+],
+"CHEMBL923": [
+{
+"key": "IIDJRNMFWXDHID-UHFFFAOYSA-N",
+"pubchem": [
+"44400168",
+"5245"
+]
+}
+],
+"CHEMBL924": [
+{
+"key": "XRASPMIURGNCCH-UHFFFAOYSA-N",
+"pubchem": [
+"68740"
+]
+}
+],
+"CHEMBL926": [
+{
+"key": "JRWZLRBJNMZMFE-UHFFFAOYSA-N",
+"pubchem": [
+"36811"
+]
+}
+],
+"CHEMBL932": [
+{
+"key": "IZEKFCXSFNUWAM-UHFFFAOYSA-N",
+"pubchem": [
+"3108"
+]
+}
+],
+"CHEMBL939": [
+{
+"key": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+"pubchem": [
+"123631"
+]
+}
+],
+"CHEMBL940": [
+{
+"key": "UGJMXCAKCUNAIE-UHFFFAOYSA-N",
+"pubchem": [
+"3446",
+"6919078"
+]
+}
+],
+"CHEMBL941": [
+{
+"key": "KTUFNOKKBVMGRW-UHFFFAOYSA-N",
+"pubchem": [
+"5291"
+]
+}
+],
+"CHEMBL96": [
+{
+"key": "BTCSSZJGUNDROE-UHFFFAOYSA-N",
+"pubchem": [
+"119",
+"6992099"
+]
+}
+],
+"CHEMBL960": [
+{
+"key": "VHOGYURTWQBHIL-UHFFFAOYSA-N",
+"pubchem": [
+"3899"
+]
+}
+],
+"CHEMBL964": [
+{
+"key": "AUZONCFQVSMFAP-UHFFFAOYSA-N",
+"pubchem": [
+"3117"
+]
+}
+],
+"CHEMBL965": [
+{
+"key": "VPJXQGSRWJZDOB-UHFFFAOYSA-O",
+"pubchem": [
+"2551"
+]
+}
+],
+"CHEMBL997": [
+{
+"key": "MPBVHIBUJCELCL-UHFFFAOYSA-N",
+"pubchem": [
+"146015366",
+"60852"
+]
+}
+],
+"CHEMBL998": [
+{
+"key": "JCCNYMKQOSZNPW-UHFFFAOYSA-N",
+"pubchem": [
+"3957"
+]
+}
+]
+}

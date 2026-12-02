@@ -14,6 +14,11 @@ This repository does not establish that these rankings were used to choose actua
 
 A later, secondary analysis applies the RIDI decision-identity audit ([ridi-audit](https://pypi.org/project/ridi-audit/) 1.1.1) to the BioGRID hypothesis queues under the frozen H5c protocol ([amendment](protocols/H7_RIDI_IDENTITY_AUDIT_20261202.md), [results](results/h7_ridi_identity_audit.md)). Switching from the conventional-selected to the structure-neutralized-selected family changed 99.0% of the top-100 queue, against at most 15.0% between leave-one-initialization-out ensembles of the same family. At K = 100 and 500, 7 and 20 relations first recorded in BioGRID 5.0.261 entered the queue and none left; at K = 1,000 and 5,000, 25 and 82 entered while 3 and 16 left. The RIDI zero-turnover certificate did not hold for either family at any K, so within-family turnover is reported empirically. Later-recorded relations reflect curation, not unbiased truth.
 
+
+## Prespecified ChEMBL uncertainty (H6b, executed 2 December 2026)
+
+The frozen ChEMBL protocol prespecified bootstrap intervals and a reviewed-target sensitivity that the frozen run had not executed ([execution note](protocols/H6B_CHEMBL_UNCERTAINTY_20261202.md), [results](results/h6b_chembl_dti_uncertainty.md)). The regenerated counts equal the frozen table at every K. The SVD minus NeuralMF difference in supported pairs was +3 (95% CI 0 to +7) at K = 100, +5 (+1 to +10) at K = 500, +4 (0 to +9) at K = 1,000, +1 (−6 to +7) at K = 5,000, −4 (−11 to +3) at K = 10,000 and −12 (−22 to −2) at K = 50,000. With 66 supported pairs the early-rank advantage is uncertain and only the K = 500 interval excludes zero; the K = 50,000 reversal in favour of NeuralMF also excludes zero. Restricting gene mappings to reviewed UniProtKB entries left every count unchanged.
+
 ## Evidence and boundaries
 
 - Endpoint degree alone discriminated observed from randomly sampled unknown pairs across four relation families. Degree matching reduced that signal. In DTI, AUROC remained 0.620 rather than reaching chance; the other three reported matched AUROCs were 0.513, 0.519 and 0.513.

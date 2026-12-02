@@ -72,13 +72,14 @@ The model therefore retained high absolute performance while showing a material 
 
 ## Figure rebuild
 
-All four main figures are generated from one public source-data table:
+The source-data table and all four main figures are generated from the machine-readable result files in `results/`; no plotted value is typed into the script:
 
 ```bash
-python analysis/build_science_figures.py
+python analysis/build_figures.py
+python analysis/validate_source_data_links.py
 ```
 
-Expected outputs are written to `figures/generated/`.
+The first command rewrites `figures/source_data_main.csv` and then draws the figures from that table only (PDF, 600-dpi PNG and TIFF in `figures/generated/`).
 
 ## Integrity rules
 
