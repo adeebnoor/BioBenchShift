@@ -1,0 +1,66 @@
+{
+  "old_release": "5.0.250",
+  "new_release": "5.0.261",
+  "historical_nodes": 11844,
+  "historical_edges": 93146,
+  "later_added_edges": 5635,
+  "score": "log1p(deg_u)*log1p(deg_v), historical degrees",
+  "tie_break": "node index",
+  "prespecified": false,
+  "rows": [
+    {
+      "k": 100,
+      "degree_only_hits": 0,
+      "recall_of_later_added": 0.0,
+      "pairs_tied_at_boundary": 1,
+      "SVD_hits_h4b": 7,
+      "NeuralMF_hits_h4b": 0,
+      "LightGCN_hits_h4b": 0
+    },
+    {
+      "k": 500,
+      "degree_only_hits": 4,
+      "recall_of_later_added": 0.000709849157054126,
+      "pairs_tied_at_boundary": 1,
+      "SVD_hits_h4b": 18,
+      "NeuralMF_hits_h4b": 1,
+      "LightGCN_hits_h4b": 4
+    },
+    {
+      "k": 1000,
+      "degree_only_hits": 5,
+      "recall_of_later_added": 0.0008873114463176575,
+      "pairs_tied_at_boundary": 3,
+      "SVD_hits_h4b": 26,
+      "NeuralMF_hits_h4b": 5,
+      "LightGCN_hits_h4b": 5
+    },
+    {
+      "k": 5000,
+      "degree_only_hits": 30,
+      "recall_of_later_added": 0.005323868677905945,
+      "pairs_tied_at_boundary": 12,
+      "SVD_hits_h4b": 87,
+      "NeuralMF_hits_h4b": 22,
+      "LightGCN_hits_h4b": 30
+    },
+    {
+      "k": 10000,
+      "degree_only_hits": 65,
+      "recall_of_later_added": 0.011535048802129548,
+      "pairs_tied_at_boundary": 5,
+      "SVD_hits_h4b": 159,
+      "NeuralMF_hits_h4b": 42,
+      "LightGCN_hits_h4b": 66
+    },
+    {
+      "k": 50000,
+      "degree_only_hits": 212,
+      "recall_of_later_added": 0.037622005323868675,
+      "pairs_tied_at_boundary": 8,
+      "SVD_hits_h4b": 522,
+      "NeuralMF_hits_h4b": 181,
+      "LightGCN_hits_h4b": 241
+    }
+  ]
+}

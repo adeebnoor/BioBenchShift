@@ -91,6 +91,9 @@ def source_rows():
     f = 'h4b_biogrid_future_yield_table.csv'
     for _, r in pd.read_csv(RES / f).iterrows():
         add(3, 'a', 'biogrid_future_hits', r.model, int(r.k), int(r.future_hits), unit='count', src=f)
+    f = 'h8_biogrid_degree_only_yield_table.csv'
+    for _, r in pd.read_csv(RES / f).iterrows():
+        add(3, 'a', 'biogrid_future_hits', 'Degree_only', int(r.k), int(r.degree_only_hits), unit='count', src=f)
     # Fig. 3b — paired bootstrap recall difference (H4c)
     f = 'h4c_biogrid_future_uncertainty_paired.csv'
     for _, r in pd.read_csv(RES / f).iterrows():
@@ -214,6 +217,8 @@ def fig3(df):
     ax = axes[0]
     a = d[d.panel == 'a']; ks = sorted(a.x.astype(int).unique())
     x = lines(ax, a, [(m, m, MODEL[m], mk) for m, mk in (('SVD', '^'), ('NeuralMF', 's'), ('LightGCN', 'D'))], ks)
+    dd = a[a.series == 'Degree_only'].assign(k=lambda z: z.x.astype(int)).set_index('k').loc[ks]
+    ax.plot(x, dd.value, color=INK, ls=(0, (2, 2)), lw=1.1, marker='x', ms=6, mew=1.3, label='Degree only (no model)', zorder=6, clip_on=False)
     ax.set_yscale('symlog', linthresh=1); ax.set_ylim(-0.3, 900)
     ax.set_yticks([0, 1, 10, 100, 500], ['0', '1', '10', '100', '500'])
     ax.legend(frameon=False, loc='lower right', handlelength=1.6)

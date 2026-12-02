@@ -60,6 +60,12 @@ figure,panel,analysis,series,x,value,lower,upper,unit,source_result
 3,a,biogrid_future_hits,LightGCN,5000,30,,,count,results/h4b_biogrid_future_yield_table.csv
 3,a,biogrid_future_hits,LightGCN,10000,66,,,count,results/h4b_biogrid_future_yield_table.csv
 3,a,biogrid_future_hits,LightGCN,50000,241,,,count,results/h4b_biogrid_future_yield_table.csv
+3,a,biogrid_future_hits,Degree_only,100,0,,,count,results/h8_biogrid_degree_only_yield_table.csv
+3,a,biogrid_future_hits,Degree_only,500,4,,,count,results/h8_biogrid_degree_only_yield_table.csv
+3,a,biogrid_future_hits,Degree_only,1000,5,,,count,results/h8_biogrid_degree_only_yield_table.csv
+3,a,biogrid_future_hits,Degree_only,5000,30,,,count,results/h8_biogrid_degree_only_yield_table.csv
+3,a,biogrid_future_hits,Degree_only,10000,65,,,count,results/h8_biogrid_degree_only_yield_table.csv
+3,a,biogrid_future_hits,Degree_only,50000,212,,,count,results/h8_biogrid_degree_only_yield_table.csv
 3,b,biogrid_recall_delta,SVD_minus_NeuralMF,100,0.00124224,0.000354925,0.00230701,recall difference (95% CI),results/h4c_biogrid_future_uncertainty_paired.csv
 3,b,biogrid_recall_delta,SVD_minus_NeuralMF,500,0.00301686,0.00159716,0.00461402,recall difference (95% CI),results/h4c_biogrid_future_uncertainty_paired.csv
 3,b,biogrid_recall_delta,SVD_minus_NeuralMF,1000,0.00372671,0.00195209,0.00567879,recall difference (95% CI),results/h4c_biogrid_future_uncertainty_paired.csv
