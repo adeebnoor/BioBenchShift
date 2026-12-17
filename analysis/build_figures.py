@@ -218,10 +218,10 @@ def fig3(df):
     a = d[d.panel == 'a']; ks = sorted(a.x.astype(int).unique())
     x = lines(ax, a, [(m, m, MODEL[m], mk) for m, mk in (('SVD', '^'), ('NeuralMF', 's'), ('LightGCN', 'D'))], ks)
     dd = a[a.series == 'Degree_only'].assign(k=lambda z: z.x.astype(int)).set_index('k').loc[ks]
-    ax.plot(x, dd.value, color=INK, ls=(0, (2, 2)), lw=1.1, marker='x', ms=6, mew=1.3, label='Degree only (no model)', zorder=6, clip_on=False)
-    ax.set_yscale('symlog', linthresh=1); ax.set_ylim(-0.3, 900)
+    ax.plot(x, dd.value, color=INK, ls=(0, (2, 2)), lw=1.1, marker='x', ms=6, mew=1.3, label='Degree only\n(no model)', zorder=6, clip_on=False)
+    ax.set_yscale('symlog', linthresh=1); ax.set_ylim(-0.3, 9000)
     ax.set_yticks([0, 1, 10, 100, 500], ['0', '1', '10', '100', '500'])
-    ax.legend(frameon=False, loc='lower right', handlelength=1.6)
+    ax.legend(frameon=False, loc='upper left', ncol=2, handlelength=1.6, columnspacing=0.8, handletextpad=0.4, borderaxespad=0.1)
     ax.set_xlabel('Queue size K'); ax.set_ylabel('Later-recorded relations in top K')
     panel(ax, 'a', 'Recovery of later evidence')
 
