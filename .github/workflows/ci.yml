@@ -28,7 +28,7 @@ jobs:
         run: python analysis/validate_source_data_links.py
 
       - name: Rebuild main figures from frozen source data
-        run: python analysis/build_science_figures.py
+        run: python analysis/build_figures.py
 
       - name: Verify public reproducibility assets
         run: |
@@ -41,8 +41,8 @@ jobs:
           test -s figures/source_data_main.csv
           test -s figures/generated/Figure1_structural_observability.png
           test -s figures/generated/Figure2_hypothesis_identity.png
-          test -s figures/generated/Figure3_biogrid_future_evidence.png
-          test -s figures/generated/Figure4_chembl_frontier.png
+          test -s figures/generated/Figure3_biogrid_later_evidence.png
+          test -s figures/generated/Figure4_chembl_independent_evidence.png
           test -s results/GATE1_SUMMARY.md
           test -s results/h4b_biogrid_future_yield_summary.json
           test -s results/h6_chembl_dti_external_summary.json
